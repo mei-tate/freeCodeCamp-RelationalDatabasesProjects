@@ -20,7 +20,7 @@ This repository contains the five certification projects for freeCodeCamp's Rela
 
 > **Project Instructions:** The following are the verbatim instructions provided for the freeCodeCamp Universe Database project. The SQL code and database implementation for this project are available in [`universe.sql`](./universe.sql).
 
-## Instructions
+### Instructions
 
 For this project, you need to log in to PostgreSQL with psql to create your database. Do that by entering `psql --username=freecodecamp --dbname=postgres` in the terminal. Make all the tests below pass to complete the project. Be sure to get creative, and have fun!
 
@@ -34,7 +34,7 @@ If you leave your virtual machine, your database may not be saved. You can make 
 
 If you are saving your progress on [freeCodeCamp.org](http://freecodecamp.org/), after getting all the tests to pass, follow the instructions above to save a dump of your database. Save the `universe.sql` file in a public repository and submit the URL to it on [freeCodeCamp.org](http://freecodecamp.org/).
 
-## Complete the tasks below
+### Complete the tasks below
 
 - [x] You should create a database named `universe`
 - [x] Be sure to connect to your database with `\c universe`. Then, you should add tables named `galaxy`, `star`, `planet`, and `moon`
