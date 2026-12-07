@@ -18,7 +18,7 @@ This repository contains the five certification projects for freeCodeCamp's Rela
 
 ## Project 1: [Build a Celestial Bodies Database](https://www.freecodecamp.org/learn/relational-databases-v9/lab-celestial-bodies-database/lab-celestial-bodies-database)
 
-> **Project Instructions:** The following are the verbatim instructions provided for the freeCodeCamp Universe Database project. The SQL code and database implementation for this project are available in [`universe.sql`](./universe.sql).
+> **Project Instructions:** The following are the verbatim instructions provided for the freeCodeCamp Universe Database project. The SQL code and database implementation for this project are available in [`universe.sql`](./project1/universe.sql).
 
 ### Instructions
 
