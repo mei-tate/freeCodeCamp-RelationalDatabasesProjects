@@ -10,7 +10,7 @@ This repository contains the five certification projects for freeCodeCamp's Rela
 
 **freeCodeCamp Profile:** [Mei Tate](https://www.freecodecamp.org/meitate)
 
-**Certification Proof:** [View Certificate]()
+**Certification Proof:** [View Certificate](https://www.freecodecamp.org/certification/meitate/relational-databases-v9)
 
 **Status:** Complete
 
