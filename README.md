@@ -12,7 +12,7 @@ This repository contains the five certification projects for freeCodeCamp's Rela
 
 **Certification Proof:** [View Certificate]()
 
-**Status:** In-progress
+**Status:** Complete
 
 ---
 
@@ -188,36 +188,36 @@ If you are saving your progress on [freeCodeCamp.org](http://freecodecamp.org/),
 
 ### Complete the tasks below
 
-- [ ] You should rename the `weight` column to `atomic_mass`
-- [ ] You should rename the `melting_point` column to `melting_point_celsius` and the `boiling_point` column to `boiling_point_celsius`
-- [ ] Your `melting_point_celsius` and `boiling_point_celsius` columns should not accept null values
-- [ ] You should add the `UNIQUE` constraint to the `symbol` and `name` columns from the `elements` table
-- [ ] Your `symbol` and `name` columns should have the `NOT NULL` constraint
-- [ ] You should set the `atomic_number` column from the `properties` table as a foreign key that references the column of the same name in the `elements` table
-- [ ] You should create a `types` table that will store the three types of elements
-- [ ] Your `types` table should have a `type_id` column that is an integer and the primary key
-- [ ] Your `types` table should have a `type` column that's a `VARCHAR` and cannot be `null`. It will store the different types from the `type` column in the `properties` table
-- [ ] You should add three rows to your `types` table whose values are the three different types from the `properties` table
-- [ ] Your `properties` table should have a `type_id` foreign key column that references the `type_id` column from the `types` table. It should be an `INT` with the `NOT NULL` constraint
-- [ ] Each row in your `properties` table should have a `type_id` value that links to the correct type from the `types` table
-- [ ] You should capitalize the first letter of all the `symbol` values in the `elements` table. Be careful to only capitalize the letter and not change any others
-- [ ] You should remove all the trailing zeros after the decimals from each row of the `atomic_mass` column. You may need to adjust a data type to `DECIMAL` for this. The final values they should be are in the `atomic_mass.txt` file
-- [ ] You should add the element with atomic number `9` to your database. Its name is `Fluorine`, symbol is `F`, mass is `18.998`, melting point is `-220`, boiling point is `-188.1`, and it's a `nonmetal`
-- [ ] You should add the element with atomic number `10` to your database. Its name is `Neon`, symbol is `Ne`, mass is `20.18`, melting point is `-248.6`, boiling point is `-246.1`, and it's a `nonmetal`
-- [ ] You should create a `periodic_table` folder in the `project` folder and turn it into a git repository with `git init`
-- [ ] Your repository should have a `main` branch with all your commits
-- [ ] Your `periodic_table` repo should have at least five commits
-- [ ] You should create an `element.sh` file in your repo folder for the program I want you to make
-- [ ] Your script (`.sh`) file should have executable permissions
-- [ ] If you run `./element.sh`, it should output only `Please provide an element as an argument.` and finish running.
-- [ ] If you run `./element.sh 1`, `./element.sh H`, or `./element.sh Hydrogen`, it should output only `The element with atomic number 1 is Hydrogen (H). It's a nonmetal, with a mass of 1.008 amu. Hydrogen has a melting point of -259.1 celsius and a boiling point of -252.9 celsius.`
-- [ ] If you run `./element.sh` script with another element as input, you should get the same output but with information associated with the given element.
-- [ ] If the argument input to your `element.sh` script doesn't exist as an `atomic_number`, `symbol`, or `name` in the database, the only output should be `I could not find that element in the database.`
-- [ ] The message for the first commit in your repo should be `Initial commit`
-- [ ] The rest of the commit messages should start with `fix:`, `feat:`, `refactor:`, `chore:`, or `test:`
-- [ ] You should delete the non existent element, whose `atomic_number` is `1000`, from the two tables
-- [ ] Your `properties` table should not have a `type` column
-- [ ] You should finish your project while on the `main` branch. Your working tree should be clean and you should not have any uncommitted changes
+- [x] You should rename the `weight` column to `atomic_mass`
+- [x] You should rename the `melting_point` column to `melting_point_celsius` and the `boiling_point` column to `boiling_point_celsius`
+- [x] Your `melting_point_celsius` and `boiling_point_celsius` columns should not accept null values
+- [x] You should add the `UNIQUE` constraint to the `symbol` and `name` columns from the `elements` table
+- [x] Your `symbol` and `name` columns should have the `NOT NULL` constraint
+- [x] You should set the `atomic_number` column from the `properties` table as a foreign key that references the column of the same name in the `elements` table
+- [x] You should create a `types` table that will store the three types of elements
+- [x] Your `types` table should have a `type_id` column that is an integer and the primary key
+- [x] Your `types` table should have a `type` column that's a `VARCHAR` and cannot be `null`. It will store the different types from the `type` column in the `properties` table
+- [x] You should add three rows to your `types` table whose values are the three different types from the `properties` table
+- [x] Your `properties` table should have a `type_id` foreign key column that references the `type_id` column from the `types` table. It should be an `INT` with the `NOT NULL` constraint
+- [x] Each row in your `properties` table should have a `type_id` value that links to the correct type from the `types` table
+- [x] You should capitalize the first letter of all the `symbol` values in the `elements` table. Be careful to only capitalize the letter and not change any others
+- [x] You should remove all the trailing zeros after the decimals from each row of the `atomic_mass` column. You may need to adjust a data type to `DECIMAL` for this. The final values they should be are in the `atomic_mass.txt` file
+- [x] You should add the element with atomic number `9` to your database. Its name is `Fluorine`, symbol is `F`, mass is `18.998`, melting point is `-220`, boiling point is `-188.1`, and it's a `nonmetal`
+- [x] You should add the element with atomic number `10` to your database. Its name is `Neon`, symbol is `Ne`, mass is `20.18`, melting point is `-248.6`, boiling point is `-246.1`, and it's a `nonmetal`
+- [x] You should create a `periodic_table` folder in the `project` folder and turn it into a git repository with `git init`
+- [x] Your repository should have a `main` branch with all your commits
+- [x] Your `periodic_table` repo should have at least five commits
+- [x] You should create an `element.sh` file in your repo folder for the program I want you to make
+- [x] Your script (`.sh`) file should have executable permissions
+- [x] If you run `./element.sh`, it should output only `Please provide an element as an argument.` and finish running.
+- [x] If you run `./element.sh 1`, `./element.sh H`, or `./element.sh Hydrogen`, it should output only `The element with atomic number 1 is Hydrogen (H). It's a nonmetal, with a mass of 1.008 amu. Hydrogen has a melting point of -259.1 celsius and a boiling point of -252.9 celsius.`
+- [x] If you run `./element.sh` script with another element as input, you should get the same output but with information associated with the given element.
+- [x] If the argument input to your `element.sh` script doesn't exist as an `atomic_number`, `symbol`, or `name` in the database, the only output should be `I could not find that element in the database.`
+- [x] The message for the first commit in your repo should be `Initial commit`
+- [x] The rest of the commit messages should start with `fix:`, `feat:`, `refactor:`, `chore:`, or `test:`
+- [x] You should delete the non existent element, whose `atomic_number` is `1000`, from the two tables
+- [x] Your `properties` table should not have a `type` column
+- [x] You should finish your project while on the `main` branch. Your working tree should be clean and you should not have any uncommitted changes
 
 ---
 
@@ -237,19 +237,19 @@ If you are saving your progress on [freeCodeCamp.org](http://freecodecamp.org/),
 
 ### Complete the tasks below
 
-- [ ] Create a `number_guessing_game` folder in the `project` folder for your program
-- [ ] Create `number_guess.sh` in your `number_guessing_game` folder and give it executable permissions
-- [ ] Your script should have a shebang at the top of the file that uses `#!/bin/bash`
-- [ ] Turn the `number_guessing_game` folder into a git repository
-- [ ] Your git repository should have at least five commits
-- [ ] Your script should randomly generate a number that users have to guess
-- [ ] When you run your script, you should prompt the user for a username with `Enter your username:`, and take a username as input. Your database should allow usernames that are 22 characters
-- [ ] If that username has been used before, it should print `Welcome back, <username>! You have played <games_played> games, and your best game took <best_game> guesses.`, with `<username>` being a users name from the database, `<games_played>` being the total number of games that user has played, and `<best_game>` being the fewest number of guesses it took that user to win the game
-- [ ] If the username has not been used before, you should print `Welcome, <username>! It looks like this is your first time here.`
-- [ ] The next line printed should be `Guess the secret number between 1 and 1000:` and input from the user should be read
-- [ ] Until they guess the secret number, it should print `It's lower than that, guess again:` if the previous input was higher than the secret number, and `It's higher than that, guess again:` if the previous input was lower than the secret number. Asking for input each time until they input the secret number.
-- [ ] If anything other than an integer is input as a guess, it should print `That is not an integer, guess again:`
-- [ ] When the secret number is guessed, your script should print `You guessed it in <number_of_guesses> tries. The secret number was <secret_number>. Nice job!` and finish running
-- [ ] The message for the first commit should be `Initial commit`
-- [ ] The rest of the commit messages should start with `fix:`, `feat:`, `refactor:`, `chore:`, or `test:`
-- [ ] You should finish your project while on the `main` branch, your working tree should be clean, and you should not have any uncommitted changes
+- [x] Create a `number_guessing_game` folder in the `project` folder for your program
+- [x] Create `number_guess.sh` in your `number_guessing_game` folder and give it executable permissions
+- [x] Your script should have a shebang at the top of the file that uses `#!/bin/bash`
+- [x] Turn the `number_guessing_game` folder into a git repository
+- [x] Your git repository should have at least five commits
+- [x] Your script should randomly generate a number that users have to guess
+- [x] When you run your script, you should prompt the user for a username with `Enter your username:`, and take a username as input. Your database should allow usernames that are 22 characters
+- [x] If that username has been used before, it should print `Welcome back, <username>! You have played <games_played> games, and your best game took <best_game> guesses.`, with `<username>` being a users name from the database, `<games_played>` being the total number of games that user has played, and `<best_game>` being the fewest number of guesses it took that user to win the game
+- [x] If the username has not been used before, you should print `Welcome, <username>! It looks like this is your first time here.`
+- [x] The next line printed should be `Guess the secret number between 1 and 1000:` and input from the user should be read
+- [x] Until they guess the secret number, it should print `It's lower than that, guess again:` if the previous input was higher than the secret number, and `It's higher than that, guess again:` if the previous input was lower than the secret number. Asking for input each time until they input the secret number.
+- [x] If anything other than an integer is input as a guess, it should print `That is not an integer, guess again:`
+- [x] When the secret number is guessed, your script should print `You guessed it in <number_of_guesses> tries. The secret number was <secret_number>. Nice job!` and finish running
+- [x] The message for the first commit should be `Initial commit`
+- [x] The rest of the commit messages should start with `fix:`, `feat:`, `refactor:`, `chore:`, or `test:`
+- [x] You should finish your project while on the `main` branch, your working tree should be clean, and you should not have any uncommitted changes
